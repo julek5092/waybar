@@ -75,7 +75,8 @@
     "name": "left-dock",
     "layer": "top",
     "position": "left",
-    "width": 36,
+    "width": 45
+,
 
     "modules-left": [
       "custom/app1",
