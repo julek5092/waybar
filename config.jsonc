@@ -1,0 +1,108 @@
+[
+  // ==========================================
+  // TOP STATUS BAR
+  // ==========================================
+  {
+    "name": "top-bar",
+    "layer": "top",
+    "position": "top",
+    "height": 34,
+    "spacing": 8,
+
+    "modules-left": [
+      "custom/launcher",
+      "niri/workspaces"
+    ],
+    "modules-center": [
+      "clock"
+    ],
+    "modules-right": [
+      "battery",
+      "cpu",
+      "memory",
+      "tray"
+    ],
+
+    "custom/launcher": {
+      "format": "⌘",
+      "on-click": "wofi --show drun",
+      "tooltip": false
+    },
+
+    "niri/workspaces": {
+      "format": "{icon}",
+      "format-icons": {
+        "active": "",
+        "default": ""
+      }
+    },
+
+    "clock": {
+      "format": "{:%H:%M}",
+      "tooltip": false
+    },
+
+    "battery": {
+      "states": {
+        "warning": 30,
+        "critical": 15
+      },
+      "format": "{icon} {capacity}%",
+      "format-charging": " {capacity}%",
+      "format-icons": ["", "", "", "", ""]
+    },
+
+    "cpu": {
+      "format": " {usage}%",
+      "interval": 2
+    },
+
+    "memory": {
+      "format": " {percentage}%",
+      "interval": 2
+    },
+
+    "tray": {
+      "icon-size": 16,
+      "spacing": 8
+    }
+  },
+
+  // ==========================================
+  // LEFT VERTICAL DOCK
+  // ==========================================
+  {
+    "name": "left-dock",
+    "layer": "top",
+    "position": "left",
+    "width": 36,
+
+    "modules-left": [
+      "custom/app1",
+      "custom/app2",
+      "custom/app3",
+      "custom/app4"
+    ],
+
+    "custom/app1": {
+      "format": "",
+      "on-click": "firefox",
+      "tooltip": false
+    },
+    "custom/app2": {
+      "format": "",
+      "on-click": "foot",
+      "tooltip": false
+    },
+    "custom/app3": {
+      "format": "",
+      "on-click": "code",
+      "tooltip": false
+    },
+    "custom/app4": {
+      "format": "",
+      "on-click": "thunar",
+      "tooltip": false
+    }
+  }
+]

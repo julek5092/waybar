@@ -1,0 +1,76 @@
+* {
+  font-family: "JetBrainsMono Nerd Font", "Symbols Nerd Font", sans-serif;
+  font-size: 13px;
+  font-weight: bold;
+  border: none;
+  border-radius: 0;
+}
+
+window#waybar {
+  background-color: #14171d;
+  color: #e0e0e0;
+}
+
+/* Top Bar Specifics */
+window#waybar.top-bar {
+  border-bottom: 1px solid #1e222b;
+}
+
+#custom-launcher {
+  font-size: 15px;
+  color: #ffffff;
+  padding: 0 10px 0 14px;
+}
+
+#workspaces button {
+  padding: 0 6px;
+  color: #8a93a2;
+  background: transparent;
+}
+
+#workspaces button.active {
+  color: #ffffff;
+}
+
+#workspaces button:hover {
+  background: #1e222b;
+}
+
+#clock {
+  color: #ffffff;
+}
+
+#battery,
+#cpu,
+#memory,
+#tray {
+  padding: 0 8px;
+  color: #e0e0e0;
+}
+
+#tray {
+  padding-right: 14px;
+}
+
+/* Left Dock Specifics */
+window#waybar.left-dock {
+  background-color: #14171d;
+  border-right: 1px solid #1e222b;
+}
+
+#custom-app1,
+#custom-app2,
+#custom-app3,
+#custom-app4 {
+  font-size: 16px;
+  color: #e0e0e0;
+  padding: 10px 0;
+}
+
+#custom-app1:hover,
+#custom-app2:hover,
+#custom-app3:hover,
+#custom-app4:hover {
+  color: #ffffff;
+  background-color: #1e222b;
+}
